@@ -1,0 +1,488 @@
+[
+ {
+  "sector": "Local Comercial No. 1",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 95.76,
+  "condo_pct": 9.83,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Local 2",
+    "s": "Calle pública",
+    "e": "Área verde central",
+    "w": "Parcela 220 (Resto)"
+   },
+   "en": {
+    "n": "Local 2",
+    "s": "Public street",
+    "e": "Central green area",
+    "w": "Parcela 220 (Resto)"
+   }
+  }
+ },
+ {
+  "sector": "Local Comercial No. 2",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 26.0,
+  "condo_pct": 2.6,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Local 3",
+    "s": "Local 1",
+    "e": "Área verde central",
+    "w": "Parcela 220 (Resto)"
+   },
+   "en": {
+    "n": "Local 3",
+    "s": "Local 1",
+    "e": "Central green area",
+    "w": "Parcela 220 (Resto)"
+   }
+  }
+ },
+ {
+  "sector": "Local Comercial No. 3",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 21.32,
+  "condo_pct": 2.19,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Local 4",
+    "s": "Local 2",
+    "e": "Área verde común",
+    "w": "Parcela 220 (Resto)"
+   },
+   "en": {
+    "n": "Local 4",
+    "s": "Local 2",
+    "e": "Common green area",
+    "w": "Parcela 220 (Resto)"
+   }
+  }
+ },
+ {
+  "sector": "Local Comercial No. 4",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 26.0,
+  "condo_pct": 2.67,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Local 5",
+    "s": "Local 3",
+    "e": "Áreas verdes comunes",
+    "w": "Parcela 220 (Resto)",
+    "above": "Borde sur de los Apts 201 y 301"
+   },
+   "en": {
+    "n": "Local 5",
+    "s": "Local 3",
+    "e": "Common green areas",
+    "w": "Parcela 220 (Resto)",
+    "above": "South edge of Apts 201 & 301"
+   }
+  }
+ },
+ {
+  "sector": "Local Comercial No. 5",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 57.12,
+  "condo_pct": 5.87,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Local 4",
+    "e": "Local 6",
+    "w": "Parcela 220 (Resto)",
+    "above": "Apt 202 (parcial)"
+   },
+   "en": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Local 4",
+    "e": "Local 6",
+    "w": "Parcela 220 (Resto)",
+    "above": "Apt 202 (partial)"
+   }
+  }
+ },
+ {
+  "sector": "Local Comercial No. 6",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 37.23,
+  "condo_pct": 3.83,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Áreas verdes comunes",
+    "e": "Baños comunes",
+    "w": "Local 5"
+   },
+   "en": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Common green areas",
+    "e": "Common bathrooms",
+    "w": "Local 5"
+   }
+  }
+ },
+ {
+  "sector": "Local Comercial No. 7",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 37.23,
+  "condo_pct": 3.82,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Áreas verdes comunes",
+    "e": "Local 8",
+    "w": "Baños y oficinas comunes",
+    "above": "Apt 203 (parcial)"
+   },
+   "en": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Common green areas",
+    "e": "Local 8",
+    "w": "Common bathrooms & offices",
+    "above": "Apt 203 (partial)"
+   }
+  }
+ },
+ {
+  "sector": "Local Comercial No. 8",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 57.12,
+  "condo_pct": 5.87,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Local 9",
+    "e": "Parcela 220-B-53",
+    "w": "Local 7"
+   },
+   "en": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Local 9",
+    "e": "Parcela 220-B-53",
+    "w": "Local 7"
+   }
+  }
+ },
+ {
+  "sector": "Local Comercial No. 9",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 24.91,
+  "condo_pct": 2.55,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Local 8",
+    "s": "Local 10",
+    "e": "Parcela 220-B-53-B",
+    "w": "Área común verde",
+    "above": "Apt 204 · borde sur de los Apts 204 y 304"
+   },
+   "en": {
+    "n": "Local 8",
+    "s": "Local 10",
+    "e": "Parcela 220-B-53-B",
+    "w": "Common green area",
+    "above": "Apt 204 · south edge of Apts 204 & 304"
+   }
+  }
+ },
+ {
+  "sector": "Local Comercial No. 10",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 24.91,
+  "condo_pct": 2.55,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Local 9",
+    "s": "Local 11",
+    "e": "Parcela 220-B-53-B",
+    "w": "Área verde común"
+   },
+   "en": {
+    "n": "Local 9",
+    "s": "Local 11",
+    "e": "Parcela 220-B-53-B",
+    "w": "Common green area"
+   }
+  }
+ },
+ {
+  "sector": "Local Comercial No. 11",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 101.05,
+  "condo_pct": 10.37,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Local 10",
+    "s": "Calle pública",
+    "e": "Parcela 220-B-53-B",
+    "w": "Área verde común"
+   },
+   "en": {
+    "n": "Local 10",
+    "s": "Public street",
+    "e": "Parcela 220-B-53-B",
+    "w": "Common green area"
+   }
+  }
+ },
+ {
+  "sector": "Apartamento No. 201",
+  "type": "residencia",
+  "level": "Segunda planta",
+  "area_m2": 57.12,
+  "condo_pct": 5.87,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Techo del Local 4",
+    "e": "Apt 202",
+    "w": "Parcela 220 (Resto)",
+    "above": "Apt 301"
+   },
+   "en": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Roof of Local 4",
+    "e": "Apt 202",
+    "w": "Parcela 220 (Resto)",
+    "above": "Apt 301"
+   }
+  }
+ },
+ {
+  "sector": "Apartamento No. 202",
+  "type": "residencia",
+  "level": "Segunda planta",
+  "area_m2": 55.73,
+  "condo_pct": 5.72,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Área común verde",
+    "e": "Apt 203",
+    "w": "Apt 201",
+    "above": "Apt 302",
+    "below": "Local 5, baños, escaleras y parte del ingreso"
+   },
+   "en": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Common green area",
+    "e": "Apt 203",
+    "w": "Apt 201",
+    "above": "Apt 302",
+    "below": "Local 5, bathrooms, stairs & part of the entry"
+   }
+  }
+ },
+ {
+  "sector": "Apartamento No. 203",
+  "type": "residencia",
+  "level": "Segunda planta",
+  "area_m2": 62.99,
+  "condo_pct": 6.46,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Área verde común",
+    "e": "Apt 204",
+    "w": "Apt 202",
+    "above": "Apt 303",
+    "below": "Local 7, baños y oficinas comunes y parte del ingreso"
+   },
+   "en": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Common green area",
+    "e": "Apt 204",
+    "w": "Apt 202",
+    "above": "Apt 303",
+    "below": "Local 7, common bathrooms & offices & part of the entry"
+   }
+  }
+ },
+ {
+  "sector": "Apartamento No. 204",
+  "type": "residencia",
+  "level": "Segunda planta",
+  "area_m2": 57.12,
+  "condo_pct": 5.87,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220-B (Resto)",
+    "s": "Techo del Local 9",
+    "e": "Parcela 220-B-53-B",
+    "w": "Apt 203",
+    "above": "Apt 304",
+    "below": "Local 9"
+   },
+   "en": {
+    "n": "Parcela 220-B (Resto)",
+    "s": "Roof of Local 9",
+    "e": "Parcela 220-B-53-B",
+    "w": "Apt 203",
+    "above": "Apt 304",
+    "below": "Local 9"
+   }
+  }
+ },
+ {
+  "sector": "Apartamento No. 301",
+  "type": "residencia",
+  "level": "Tercera planta",
+  "area_m2": 57.12,
+  "condo_pct": 5.72,
+  "dimensions": null,
+  "occupant": null,
+  "status": "occupied",
+  "layout": {
+   "es": {
+    "n": "Parcela 220-B (Resto)",
+    "s": "Techo del Local 4",
+    "e": "Apt 302",
+    "w": "Parcela 220 (Resto)",
+    "below": "Apt 201"
+   },
+   "en": {
+    "n": "Parcela 220-B (Resto)",
+    "s": "Roof of Local 4",
+    "e": "Apt 302",
+    "w": "Parcela 220 (Resto)",
+    "below": "Apt 201"
+   }
+  }
+ },
+ {
+  "sector": "Apartamento No. 302",
+  "type": "residencia",
+  "level": "Tercera planta",
+  "area_m2": 55.73,
+  "condo_pct": 5.72,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Área verde común",
+    "e": "Apt 303",
+    "w": "Apt 301",
+    "below": "Apt 202"
+   },
+   "en": {
+    "n": "Parcela 220 (Resto)",
+    "s": "Common green area",
+    "e": "Apt 303",
+    "w": "Apt 301",
+    "below": "Apt 202"
+   }
+  }
+ },
+ {
+  "sector": "Apartamento No. 303",
+  "type": "residencia",
+  "level": "Tercera planta",
+  "area_m2": 62.99,
+  "condo_pct": 6.46,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220-B (Resto)",
+    "s": "Área verde común",
+    "e": "Apt 304",
+    "w": "Apt 302",
+    "below": "Apt 203"
+   },
+   "en": {
+    "n": "Parcela 220-B (Resto)",
+    "s": "Common green area",
+    "e": "Apt 304",
+    "w": "Apt 302",
+    "below": "Apt 203"
+   }
+  }
+ },
+ {
+  "sector": "Apartamento No. 304",
+  "type": "residencia",
+  "level": "Tercera planta",
+  "area_m2": 57.12,
+  "condo_pct": 5.97,
+  "dimensions": null,
+  "occupant": null,
+  "status": "unknown",
+  "layout": {
+   "es": {
+    "n": "Parcela 220-B (Resto)",
+    "s": "Techo del Local 9",
+    "e": "Parcela 220-B-53-B",
+    "w": "Apt 303",
+    "below": "Apt 204"
+   },
+   "en": {
+    "n": "Parcela 220-B (Resto)",
+    "s": "Roof of Local 9",
+    "e": "Parcela 220-B-53-B",
+    "w": "Apt 303",
+    "below": "Apt 204"
+   }
+  }
+ }
+]

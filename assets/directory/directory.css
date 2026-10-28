@@ -1,0 +1,47 @@
+/* Plaza de la Luna — area directory + things-to-do guide.
+   Design language: ivory / sand / deep teal / gold, Playfair Display + Inter.
+   All colors ride the site theme variables, so light and dark themes both hold. */
+
+.dirc-tools{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:38px}
+.dirc-chips{display:flex;flex-wrap:wrap;gap:8px}
+.dirc-chip{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 .9rem 'Inter',system-ui,sans-serif;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease}
+.dirc-chip:hover{border-color:var(--gold)}
+.dirc-chip.is-active{background:var(--teal);border-color:var(--teal);color:#fff}
+.dirc-chip .dirc-n{opacity:.7;font-weight:500;font-size:.82em}
+.dirc-search{flex:1 1 230px;max-width:340px;height:48px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:400 .95rem 'Inter',system-ui,sans-serif}
+.dirc-search::placeholder{color:var(--muted)}
+.dirc-chip:focus-visible,.dirc-search:focus-visible,.dirc-btn:focus-visible,.dirc-xlink:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+.dirc-grid{align-items:stretch}
+.dirc-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 20px;box-shadow:0 10px 34px rgba(7,41,42,.08);display:flex;flex-direction:column}
+.dirc-card:target{outline:2px solid var(--gold);outline-offset:2px}
+.dirc-cat{letter-spacing:.18em;text-transform:uppercase;font-size:.68rem;font-weight:700;color:var(--teal-soft);margin:0}
+[data-theme="dark"] .dirc-cat{color:var(--gold-soft)}
+.dirc-name{margin:.4rem 0 .25rem;font-size:1.3rem;line-height:1.25}
+.dirc-zone{color:var(--muted);font-size:.86rem;font-weight:600;margin:0}
+.dirc-desc{color:var(--muted);font-size:.94rem;margin:.55rem 0 0}
+.dirc-hours{font-size:.86rem;color:var(--ink);margin:.6rem 0 0}
+.dirc-hours span{letter-spacing:.12em;text-transform:uppercase;font-size:.66rem;font-weight:700;color:var(--muted);margin-right:.45rem}
+.dirc-actions{margin-top:auto;padding-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.dirc-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid var(--sand2);background:transparent;color:var(--ink);font:600 .88rem 'Inter',system-ui,sans-serif;text-decoration:none;transition:border-color .2s ease,background .2s ease}
+.dirc-btn:hover{border-color:var(--gold)}
+.dirc-btn-call{background:var(--teal);border-color:var(--teal);color:#fff}
+.dirc-btn-call:hover{background:var(--teal-soft)}
+.dirc-btn-wa{background:linear-gradient(135deg,var(--gold) 0%,#B28A3E 100%);border-color:transparent;color:#fff;box-shadow:0 8px 22px rgba(198,161,91,.32)}
+.dirc-xlink{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;color:var(--teal-soft);font-weight:600;font-size:.9rem;text-decoration:none}
+.dirc-xlink:hover{text-decoration:underline}
+[data-theme="dark"] .dirc-xlink{color:var(--gold-soft)}
+
+.dirc-count{text-align:center;color:var(--muted);font-size:.85rem;margin-top:20px}
+.dirc-empty{text-align:center;color:var(--muted);padding:30px 0 4px;margin:0}
+.dirc-fallback{padding:34px 0 6px;color:var(--muted)}
+
+.dirc-cta{margin-top:46px;text-align:center;background:var(--ivory2);border:1px solid var(--line);border-radius:var(--radius);padding:36px 24px 40px}
+.dirc-cta h3{margin:0 0 .45rem;font-size:1.45rem}
+.dirc-cta p{color:var(--muted);max-width:560px;margin:0 auto}
+.dirc-cta .btn{margin-top:18px}
+
+@media (max-width:760px){
+  .dirc-tools{flex-direction:column;align-items:stretch}
+  .dirc-search{flex:none;height:48px;max-width:none;width:100%}
+}

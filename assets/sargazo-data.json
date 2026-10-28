@@ -1,0 +1,109 @@
+{
+ "current": {
+  "also_present_en": "",
+  "also_present_es": "",
+  "cadence": "daily",
+  "field_date": "2026-10-23",
+  "level_en": "Very high",
+  "level_es": "Muy alto",
+  "map_credit": "NOAA CoastWatch / AOML + USF — SIR v1.5, field of 2026-10-23",
+  "map_image": "assets/img/sargazo-sir-greater-20261023.png",
+  "note_en": "Automated reading of the official SIR field of October 23, 2026 (Greater Antilles map): the south coast of Hispaniola, including the Juan Dolio stretch, classifies mostly at very high level (red).",
+  "note_es": "Lectura automática del campo oficial SIR del 23 de octubre de 2026 (mapa de las Antillas Mayores): la costa sur de La Española, incluido el tramo de Juan Dolio, se clasifica mayormente en nivel muy alto (red).",
+  "observation_date": "2026-10-23",
+  "observation_label_en": "Latest satellite observation",
+  "observation_label_es": "Última observación satelital",
+  "sampling": {
+   "corroboration": "USF SaWS monthly outlook bulletin (latest: 2026-09-30)",
+   "daily_product_note": "USF SaWS daily VAS imagery is an interactive viewer without a documented machine-readable per-coordinate endpoint; the operational NOAA/USF SIR field derived from the same USF AFAI daily composites is the freshest machine-readable sector source.",
+   "method": "Coastal pixels of the NOAA/AOML SIR v1.5 Greater Antilles field (built from USF AFAI daily satellite composites) classified automatically at the Juan Dolio sector of the plaza coordinates (refresh_sargazo.py, daily job on the P920); the product aggregates a 50–100 km neighborhood per coastal pixel. Class shares this field: medium 37%, high 63%.",
+   "primary_source": "NOAA CoastWatch / AOML SIR v1.5 (USF AFAI inputs) - daily",
+   "sector_lat": 18.4279366,
+   "sector_lng": -69.4099935
+  },
+  "sir_category": "high",
+  "sir_color": "red",
+  "source_name": "NOAA CoastWatch / AOML — Sargassum Inundation Risk (SIR v1.5)",
+  "source_url": "https://cwcgom.aoml.noaa.gov/SIR/"
+ },
+ "disclaimer_en": "An experimental NOAA/USF product, subject to validation; it shows coastal inundation potential, not a forecast. The classification is read from the published satellite field (50–100 km neighborhood per coastal pixel) and can change within days.",
+ "disclaimer_es": "Producto experimental de NOAA/USF, sujeto a validación; muestra potencial de inundación costera, no es un pronóstico. La clasificación se lee del campo satelital publicado (vecindad de 50–100 km por píxel costero) y puede variar en pocos días.",
+ "history": [
+  {
+   "period": "2026-06",
+   "source": "USF OOL",
+   "text_en": "The Caribbean recorded its highest-ever sargassum amount for a June (USF bulletins).",
+   "text_es": "El Caribe registró su mayor cantidad histórica de sargazo para un mes de junio (boletines USF)."
+  },
+  {
+   "period": "2026-07",
+   "source": "USF OOL",
+   "text_en": "Peak of the 2026 season in the Caribbean.",
+   "text_es": "Pico de la temporada 2026 en el Caribe."
+  },
+  {
+   "period": "2026-08",
+   "source": "USF OOL (2026-09-30)",
+   "text_en": "Total amount in the belt halved versus July.",
+   "text_es": "La cantidad total en la faja se redujo a la mitad frente a julio."
+  },
+  {
+   "period": "2026-09",
+   "source": "USF OOL (2026-09-30)",
+   "text_en": "Halved again versus August; eastern Caribbean declining.",
+   "text_es": "Nueva reducción a la mitad frente a agosto; Caribe oriental en descenso."
+  },
+  {
+   "period": "2026-10-23",
+   "source": "NOAA SIR v1.5",
+   "text_es": "Campo SIR diario: costa sur de La Española en nivel muy alto.",
+   "text_en": "Daily SIR field: south coast of Hispaniola at very high level."
+  }
+ ],
+ "license_note": "NOAA data are U.S. Government works (public domain). USF SaWS imagery requires permission for republication and is therefore linked, not copied.",
+ "outlook": {
+  "bulletin_date": "2026-09-30",
+  "source_name": "USF Optical Oceanography Lab — Sargassum Outlook (SaWS, monthly)",
+  "source_url": "https://optics.marine.usf.edu/projects/saws.html",
+  "summary_en": "Total sargassum in the Atlantic belt halved in August and again in September; the eastern Caribbean also declined. USF outlook: amounts will keep decreasing until possibly November and beaching events will continue, but less severe than in summer.",
+  "summary_es": "La cantidad total de sargazo en la faja atlántica se redujo a la mitad en agosto y otra vez en septiembre; el Caribe oriental también descendió. La perspectiva de la USF: las cantidades seguirán bajando hasta posiblemente noviembre y los arribazones continuarán, pero menos severos que en verano.",
+  "trend": "declining",
+  "trend_en": "Declining",
+  "trend_es": "En descenso"
+ },
+ "scale_map": {
+  "high": {
+   "banner_color": "red",
+   "site_en": "Very high",
+   "site_es": "Muy alto"
+  },
+  "low": {
+   "banner_color": "green",
+   "site_en": "Low",
+   "site_es": "Bajo"
+  },
+  "medium": {
+   "banner_color": "orange",
+   "site_en": "High",
+   "site_es": "Alto"
+  },
+  "none_reported": {
+   "banner_color": "green",
+   "site_en": "None",
+   "site_es": "Nulo"
+  },
+  "warning": {
+   "banner_color": "yellow",
+   "site_en": "Moderate",
+   "site_es": "Moderado"
+  }
+ },
+ "schema": "pdl-sargazo/1",
+ "sector": {
+  "lat": 18.4279366,
+  "lng": -69.4099935,
+  "name_en": "South coast of Hispaniola — Juan Dolio / San Pedro de Macorís",
+  "name_es": "Costa sur de La Española — Juan Dolio / San Pedro de Macorís"
+ },
+ "updated": "2026-10-17"
+}

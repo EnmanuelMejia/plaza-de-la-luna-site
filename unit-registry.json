@@ -1,0 +1,138 @@
+[
+ {
+  "sector": "Local Comercial No. 1",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 95.76,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Local Comercial No. 2",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 26.0,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Local Comercial No. 3",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 21.32,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Local Comercial No. 4",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 26.0,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Local Comercial No. 5",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 57.12,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Local Comercial No. 6",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 37.23,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Local Comercial No. 7",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 37.23,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Local Comercial No. 8",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 57.12,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Local Comercial No. 9",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 24.91,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Local Comercial No. 10",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 24.91,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Local Comercial No. 11",
+  "type": "local",
+  "level": "Primera planta",
+  "area_m2": 101.05,
+  "status": "unknown",
+  "occupant": null
+ },
+ {
+  "sector": "Apartamento No. 201",
+  "type": "residencia",
+  "level": "Segunda planta",
+  "area_m2": 57.12
+ },
+ {
+  "sector": "Apartamento No. 202",
+  "type": "residencia",
+  "level": "Segunda planta",
+  "area_m2": 55.73
+ },
+ {
+  "sector": "Apartamento No. 203",
+  "type": "residencia",
+  "level": "Segunda planta",
+  "area_m2": 62.99
+ },
+ {
+  "sector": "Apartamento No. 204",
+  "type": "residencia",
+  "level": "Segunda planta",
+  "area_m2": 57.12
+ },
+ {
+  "sector": "Apartamento No. 301",
+  "type": "residencia",
+  "level": "Tercera planta",
+  "area_m2": 57.12
+ },
+ {
+  "sector": "Apartamento No. 302",
+  "type": "residencia",
+  "level": "Tercera planta",
+  "area_m2": 55.73
+ },
+ {
+  "sector": "Apartamento No. 303",
+  "type": "residencia",
+  "level": "Tercera planta",
+  "area_m2": 62.99
+ },
+ {
+  "sector": "Apartamento No. 304",
+  "type": "residencia",
+  "level": "Tercera planta",
+  "area_m2": 57.12
+ }
+]

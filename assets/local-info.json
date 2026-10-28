@@ -1,0 +1,643 @@
+{
+  "schema": "pdl-local-info/1",
+  "fetched_at": "2026-10-25T12:48:04-04:00",
+  "location": {
+    "name": "Plaza de la Luna, Juan Dolio",
+    "lat": 18.4279366,
+    "lon": -69.4099935,
+    "province": "San Pedro de Macoris"
+  },
+  "sources": [
+    {
+      "name": "COE - coe.gob.do",
+      "kind": "alerts"
+    },
+    {
+      "name": "Defensa Civil - defensacivil.gob.do",
+      "kind": "alerts"
+    },
+    {
+      "name": "INDOMET - indomet.gob.do",
+      "kind": "weather-official"
+    },
+    {
+      "name": "Open-Meteo API",
+      "kind": "weather"
+    },
+    {
+      "name": "BCRD - bancentral.gov.do",
+      "kind": "rates"
+    },
+    {
+      "name": "open.er-api.com",
+      "kind": "rates-crosscheck"
+    },
+    {
+      "name": "RSS: Conexion 23 / Diario Libre / El Nuevo Diario / El Dia",
+      "kind": "news"
+    }
+  ],
+  "alerts": {
+    "status": "ok",
+    "coe": {
+      "status": "ok",
+      "bulletin_title": "El COE coloca 04 provincia en alerta amarilla y mantiene 08 provincias y el Distrito Nacional en alerta verde",
+      "bulletin_url": "https://coe.gob.do/index.php/noticias/item/1207-el-coe-coloca-04-provincia-en-alerta-amarilla-y-mantiene-08-provincias-y-el-distrito-nacional-en-alerta-verde-debido-a-que-el-boletin-del-indomet",
+      "bulletin_date": "2026-10-25T00:00:00-04:00",
+      "levels": {
+        "verde": [
+          "SANTO DOMINGO",
+          "DISTRITO NACIONAL",
+          "AZUA",
+          "SAN JUAN",
+          "PERAVIA",
+          "SAN CRISTOBAL",
+          "SAN JOSE DE OCOA",
+          "ELIAS PINA",
+          "DAJABON"
+        ],
+        "amarilla": [
+          "PEDERNALES",
+          "BARAHONA",
+          "BAHORUCO",
+          "INDEPENDENCIA"
+        ],
+        "roja": []
+      },
+      "spm_level": null,
+      "parse_warning": null,
+      "checked_at": "2026-10-25T12:48:12-04:00",
+      "source": "Centro de Operaciones de Emergencias (COE) - coe.gob.do",
+      "source_url": "https://coe.gob.do/index.php/noticias"
+    },
+    "tropical": [],
+    "spm_level": null,
+    "checked_at": "2026-10-25T12:48:12-04:00",
+    "defensa_civil": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "Director Carlos Paulino participa en encuentro iberoamericano de Protección Civil en España",
+          "url": "https://www.defensacivil.gob.do/noticias/item/director-carlos-paulino-participa-en-encuentro-iberoamericano-de-proteccion-civil-en-espana?category_id=4",
+          "published": null
+        },
+        {
+          "title": "“Hablemos del Cáncer de Mama”: Defensa Civil realiza charla para orientar a colaboradores sobre la enfermedad",
+          "url": "https://www.defensacivil.gob.do/noticias/item/hablemos-del-cancer-de-mama-defensa-civil-realiza-charla-para-orientar-a-colaboradores-sobre-la-enfermedad",
+          "published": null
+        },
+        {
+          "title": "Defensa Civil, Armada Dominicana y COE fortalecen coordinación para responder a emergencias",
+          "url": "https://www.defensacivil.gob.do/noticias/item/defensa-civil-armada-dominicana-y-coe-fortalecen-coordinacion-para-responder-a-emergencias?category_id=4",
+          "published": null
+        },
+        {
+          "title": "Director Defensa Civil, Carlos Paulino, asiste a encuentro de alto nivel CPMR Santiago",
+          "url": "https://www.defensacivil.gob.do/noticias/item/director-defensa-civil-carlos-paulino-asiste-a-encuentro-de-alto-nivel-cpmr-santiago?category_id=4",
+          "published": null
+        }
+      ],
+      "checked_at": "2026-10-25T12:48:20-04:00",
+      "source": "Defensa Civil - defensacivil.gob.do",
+      "source_url": "https://www.defensacivil.gob.do/noticias"
+    },
+    "strip": {
+      "active": false,
+      "level": null,
+      "title": null,
+      "issued": null,
+      "source_url": null,
+      "checked_at": "2026-10-25T12:48:20-04:00"
+    }
+  },
+  "weather": {
+    "status": "ok",
+    "source": "Open-Meteo API (api.open-meteo.com)",
+    "source_url": "https://open-meteo.com/",
+    "observed_at": "2026-10-25T12:45:00-04:00",
+    "fetched_at": "2026-10-25T12:48:36-04:00",
+    "current": {
+      "temp_c": 28.6,
+      "feels_c": 33.1,
+      "humidity_pct": 76,
+      "pressure_hpa": 1012.8,
+      "wind_kmh": 16.7,
+      "wind_dir_deg": 173,
+      "precip_mm": 0.0,
+      "code": 3,
+      "condition": "cloudy",
+      "is_day": true
+    },
+    "hourly": [
+      {
+        "time": "2026-10-25T13:00",
+        "temp": 28.7,
+        "precip_prob": 96,
+        "code": 51,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-25T14:00",
+        "temp": 28.1,
+        "precip_prob": 94,
+        "code": 51,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-25T15:00",
+        "temp": 28.1,
+        "precip_prob": 87,
+        "code": 3,
+        "condition": "cloudy"
+      },
+      {
+        "time": "2026-10-25T16:00",
+        "temp": 28.2,
+        "precip_prob": 76,
+        "code": 2,
+        "condition": "partly"
+      },
+      {
+        "time": "2026-10-25T17:00",
+        "temp": 28.2,
+        "precip_prob": 69,
+        "code": 3,
+        "condition": "cloudy"
+      },
+      {
+        "time": "2026-10-25T18:00",
+        "temp": 27.1,
+        "precip_prob": 67,
+        "code": 51,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-25T19:00",
+        "temp": 26.6,
+        "precip_prob": 69,
+        "code": 51,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-25T20:00",
+        "temp": 25.5,
+        "precip_prob": 71,
+        "code": 51,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-25T21:00",
+        "temp": 26.0,
+        "precip_prob": 73,
+        "code": 80,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-25T22:00",
+        "temp": 26.0,
+        "precip_prob": 76,
+        "code": 51,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-25T23:00",
+        "temp": 25.9,
+        "precip_prob": 78,
+        "code": 53,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T00:00",
+        "temp": 25.2,
+        "precip_prob": 79,
+        "code": 95,
+        "condition": "storm"
+      },
+      {
+        "time": "2026-10-26T01:00",
+        "temp": 25.3,
+        "precip_prob": 80,
+        "code": 53,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T02:00",
+        "temp": 25.4,
+        "precip_prob": 82,
+        "code": 53,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T03:00",
+        "temp": 25.6,
+        "precip_prob": 88,
+        "code": 51,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T04:00",
+        "temp": 25.6,
+        "precip_prob": 95,
+        "code": 51,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T05:00",
+        "temp": 25.1,
+        "precip_prob": 100,
+        "code": 55,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T06:00",
+        "temp": 25.4,
+        "precip_prob": 100,
+        "code": 53,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T07:00",
+        "temp": 25.2,
+        "precip_prob": 97,
+        "code": 53,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T08:00",
+        "temp": 25.4,
+        "precip_prob": 94,
+        "code": 53,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T09:00",
+        "temp": 26.2,
+        "precip_prob": 90,
+        "code": 51,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T10:00",
+        "temp": 27.1,
+        "precip_prob": 86,
+        "code": 51,
+        "condition": "rain"
+      },
+      {
+        "time": "2026-10-26T11:00",
+        "temp": 27.8,
+        "precip_prob": 84,
+        "code": 2,
+        "condition": "partly"
+      },
+      {
+        "time": "2026-10-26T12:00",
+        "temp": 28.2,
+        "precip_prob": 86,
+        "code": 51,
+        "condition": "rain"
+      }
+    ],
+    "daily": [
+      {
+        "date": "2026-10-25",
+        "code": 95,
+        "condition": "storm",
+        "t_max": 28.7,
+        "t_min": 25.0,
+        "precip_prob_max": 96,
+        "sunrise": "2026-10-25T06:34",
+        "sunset": "2026-10-25T18:08"
+      },
+      {
+        "date": "2026-10-26",
+        "code": 95,
+        "condition": "storm",
+        "t_max": 28.5,
+        "t_min": 25.1,
+        "precip_prob_max": 100,
+        "sunrise": "2026-10-26T06:34",
+        "sunset": "2026-10-26T18:07"
+      },
+      {
+        "date": "2026-10-27",
+        "code": 95,
+        "condition": "storm",
+        "t_max": 29.1,
+        "t_min": 24.4,
+        "precip_prob_max": 92,
+        "sunrise": "2026-10-27T06:35",
+        "sunset": "2026-10-27T18:07"
+      },
+      {
+        "date": "2026-10-28",
+        "code": 95,
+        "condition": "storm",
+        "t_max": 28.3,
+        "t_min": 24.2,
+        "precip_prob_max": 74,
+        "sunrise": "2026-10-28T06:35",
+        "sunset": "2026-10-28T18:06"
+      },
+      {
+        "date": "2026-10-29",
+        "code": 45,
+        "condition": "fog",
+        "t_max": 29.9,
+        "t_min": 23.1,
+        "precip_prob_max": 61,
+        "sunrise": "2026-10-29T06:36",
+        "sunset": "2026-10-29T18:06"
+      },
+      {
+        "date": "2026-10-30",
+        "code": 3,
+        "condition": "cloudy",
+        "t_max": 30.1,
+        "t_min": 23.4,
+        "precip_prob_max": 55,
+        "sunrise": "2026-10-30T06:36",
+        "sunset": "2026-10-30T18:05"
+      },
+      {
+        "date": "2026-10-31",
+        "code": 51,
+        "condition": "rain",
+        "t_max": 31.0,
+        "t_min": 23.0,
+        "precip_prob_max": 74,
+        "sunrise": "2026-10-31T06:36",
+        "sunset": "2026-10-31T18:05"
+      }
+    ],
+    "official": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "Boletín de Riesgo por Calor: Vigente hasta el 6 de octubre",
+          "url": "https://indomet.gob.do/noticias/boletin-de-riesgo-por-calor-vigente-hasta-el-6-de-octubre/",
+          "published": "2026-09-30T18:05:35-04:00",
+          "special": true
+        },
+        {
+          "title": "Boletín de Riesgo por Calor: Vigente hasta el 29 de septiembre 2026",
+          "url": "https://indomet.gob.do/noticias/boletin-de-riesgo-por-calor-vigente-hasta-el-29-de-septiembre-2026/",
+          "published": "2026-09-23T15:22:59-04:00",
+          "special": true
+        },
+        {
+          "title": "Boletín de Riesgo por Calor: Vigente hasta el 22 de septiembre 2026",
+          "url": "https://indomet.gob.do/noticias/boletin-de-riesgo-por-calor-vigente-hasta-el-22-de-septiembre-2026/",
+          "published": "2026-09-15T14:26:00-04:00",
+          "special": true
+        },
+        {
+          "title": "Boletín de Riesgo por Calor:Vigente hasta el 15 de septiembre de 2026",
+          "url": "https://indomet.gob.do/noticias/boletin-de-riesgo-por-calorvigente-hasta-el-15-de-septiembre-de-2026/",
+          "published": "2026-09-09T10:40:39-04:00",
+          "special": true
+        },
+        {
+          "title": "Indomet participa en Simulacro Nacional de Evacuación por terremoto 2026",
+          "url": "https://indomet.gob.do/noticias/indomet-participa-en-simulacro-nacional-de-evacuacion-por-terremoto-2026/",
+          "published": "2026-09-08T13:38:40-04:00",
+          "special": false
+        }
+      ],
+      "checked_at": "2026-10-25T12:48:44-04:00",
+      "source": "INDOMET (Instituto Dominicano de Meteorologia) - indomet.gob.do",
+      "source_url": "https://indomet.gob.do/"
+    }
+  },
+  "hero_weather": {
+    "state": "ok",
+    "condition": "cloudy",
+    "wmo_code": 3,
+    "is_day": true,
+    "sun_phase": "day",
+    "wind_kmh": 16.7,
+    "wind_class": "breeze",
+    "precip_mm": 0.0,
+    "temp_c": 28.6,
+    "observed_at": "2026-10-25T12:45:00-04:00",
+    "fetched_at": "2026-10-25T12:48:36-04:00"
+  },
+  "rates": {
+    "status": "ok",
+    "source": "Banco Central de la Republica Dominicana (BCRD) - bancentral.gov.do",
+    "source_url": "https://www.bancentral.gov.do/",
+    "table_url": "https://cdn.bancentral.gov.do/documents/estadisticas/mercado-cambiario/documents/TMC4001.pdf",
+    "rate_date": "2026-10-23",
+    "table_date": "2026-10-22",
+    "usd": {
+      "compra": 60.3454,
+      "venta": 60.7345
+    },
+    "eur": {
+      "compra": 68.1627,
+      "venta": null,
+      "venta_note": "BCRD no publica tasa de venta del euro en su tabla de divisas convertibles (TMC4001, solo compra); venta no mostrada."
+    },
+    "crosscheck": {
+      "provider": "open.er-api.com (market mid-rate, cross-check only)",
+      "usd_dop": 61.415139,
+      "eur_dop": 68.8026,
+      "updated_utc": "Sun, 25 Oct 2026 00:02:31 +0000"
+    },
+    "fetched_at": "2026-10-25T12:49:08-04:00"
+  },
+  "news": {
+    "status": "ok",
+    "items": [
+      {
+        "title": "Muere de un infarto arquitecto Carlos Tomas Ramos en San Pedro de Macoris",
+        "url": "https://conexion23.com/muere-de-un-infarto-arquitecto-carlos-tomas-ramos-en-san-pedro-de-macoris/",
+        "published": "2026-10-25T09:22:25-04:00",
+        "outlet": "Conexion 23 - San Pedro de Macoris",
+        "scope": "local"
+      },
+      {
+        "title": "Radhamés Jiménez pone en circulación obra: “Las cárceles: el último eslabón del Sistema de Justicia Dominicano”",
+        "url": "https://conexion23.com/radhames-jimenez-pone-en-circulacion-su-obra-las-carceles-el-ultimo-eslabon-del-sistema-de-justicia-dominicano/",
+        "published": "2026-10-24T09:30:28-04:00",
+        "outlet": "Conexion 23 - San Pedro de Macoris",
+        "scope": "local"
+      },
+      {
+        "title": "Hallan cuerpo de hombre en las aguas del río Yabón Sabana de la Mar",
+        "url": "https://conexion23.com/hallan-cuerpo-de-hombre-en-las-aguas-del-rio-yabon-sabana-de-la-mar/",
+        "published": "2026-10-23T07:40:57-04:00",
+        "outlet": "Conexion 23 - Provincias del Este",
+        "scope": "local"
+      },
+      {
+        "title": "Se esperan lluvias para San Pedro de Macoris por efecto de una vaguada",
+        "url": "https://conexion23.com/se-esperan-lluvias-para-san-pedro-de-macoris-por-efecto-de-una-vaguada/",
+        "published": "2026-10-22T18:19:43-04:00",
+        "outlet": "Conexion 23 - San Pedro de Macoris",
+        "scope": "local"
+      },
+      {
+        "title": "Radhamés Jiménez pondrá en circulación en San Pedro de Macorís este viernes su libro, “Las cárceles, el último eslabón del Sistema de Justicia Penal”",
+        "url": "https://conexion23.com/radhames-jimenez-pondra-en-circulacion-en-san-pedro-de-macoris-este-viernes-su-libro-las-carceles-el-ultimo-eslabon-del-sistema-de-justicia-penal/",
+        "published": "2026-10-22T07:55:22-04:00",
+        "outlet": "Conexion 23 - San Pedro de Macoris",
+        "scope": "local"
+      },
+      {
+        "title": "Coalición Dominicana de Escritores agradece respaldo en su novena Feria Internacional del Libro dedicada a Franklin Peña",
+        "url": "https://conexion23.com/coalicion-dominicana-de-escritores-agradece-respaldo-en-su-novena-feria-internacional-del-libro-dedicada-a-franklin-pena/",
+        "published": "2026-10-21T17:30:44-04:00",
+        "outlet": "Conexion 23 - San Pedro de Macoris",
+        "scope": "local"
+      },
+      {
+        "title": "La Toma Hard Enduro celebra su décima edición con hasta 600 corredores",
+        "url": "https://elnuevodiario.com.do/la-toma-hard-enduro-celebra-su-decima-edicion-con-hasta-600-corredores/",
+        "published": "2026-10-25T12:47:36-04:00",
+        "outlet": "El Nuevo Diario",
+        "scope": "nacional"
+      },
+      {
+        "title": "Agricultura y FAO firman acuerdo por US$480,000 para mecanización y sanidad agropecuaria",
+        "url": "https://elnuevodiario.com.do/agricultura-y-fao-firman-acuerdo-por-us480000-para-mecanizacion-y-sanidad-agropecuaria/",
+        "published": "2026-10-25T12:46:38-04:00",
+        "outlet": "El Nuevo Diario",
+        "scope": "nacional"
+      },
+      {
+        "title": "PLD intensifica reorganización de sus estructuras con miras a las elecciones de 2028",
+        "url": "https://elnuevodiario.com.do/pld-intensifica-reorganizacion-de-sus-estructuras-con-miras-a-las-elecciones-de-2028/",
+        "published": "2026-10-25T12:38:46-04:00",
+        "outlet": "El Nuevo Diario",
+        "scope": "nacional"
+      },
+      {
+        "title": "La SIP califica de «crítica» la situación de la libertad de prensa en Haití",
+        "url": "https://elnuevodiario.com.do/la-sip-califica-de-critica-la-situacion-de-la-libertad-de-prensa-en-haiti/",
+        "published": "2026-10-25T12:38:15-04:00",
+        "outlet": "El Nuevo Diario",
+        "scope": "nacional"
+      },
+      {
+        "title": "Vuelco de patana bloquea el paso entre Loma de Cabrera y Capotillo en Dajabón",
+        "url": "https://elnuevodiario.com.do/vuelco-de-patana-bloquea-el-paso-entre-loma-de-cabrera-y-capotillo-en-dajabon/",
+        "published": "2026-10-25T12:34:13-04:00",
+        "outlet": "El Nuevo Diario",
+        "scope": "nacional"
+      },
+      {
+        "title": "Ministerio de Trabajo da 30 días a bancas de lotería para cumplir normas laborales",
+        "url": "https://eldia.com.do/ministerio-de-trabajo-da-30-dias-a-bancas-de-loteria-para-cumplir-normas-laborales/",
+        "published": "2026-10-25T12:31:17-04:00",
+        "outlet": "El Dia",
+        "scope": "nacional"
+      },
+      {
+        "title": "González Urrutia asegura que María Corina Machado ya se encuentra en Venezuela",
+        "url": "https://elnuevodiario.com.do/gonzalez-urrutia-asegura-que-maria-corina-machado-ya-se-encuentra-en-venezuela/",
+        "published": "2026-10-25T12:21:24-04:00",
+        "outlet": "El Nuevo Diario",
+        "scope": "nacional"
+      },
+      {
+        "title": "Energía y Minas lleva electricidad a 121 familias y anuncia nuevas obras en Monte Plata",
+        "url": "https://elnuevodiario.com.do/energia-y-minas-lleva-electricidad-a-121-familias-y-anuncia-nuevas-obras-en-monte-plata/",
+        "published": "2026-10-25T12:18:36-04:00",
+        "outlet": "El Nuevo Diario",
+        "scope": "nacional"
+      }
+    ],
+    "feeds": [
+      {
+        "outlet": "Conexion 23 - San Pedro de Macoris",
+        "url": "https://conexion23.com/category/spm/feed/",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "outlet": "Conexion 23 - Provincias del Este",
+        "url": "https://conexion23.com/category/provincias-del-este/feed/",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "outlet": "Diario Libre",
+        "url": "https://www.diariolibre.com/feed/portada.xml",
+        "ok": true,
+        "items": 35
+      },
+      {
+        "outlet": "El Nuevo Diario",
+        "url": "https://elnuevodiario.com.do/feed/",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "outlet": "El Dia",
+        "url": "https://eldia.com.do/feed/",
+        "ok": true,
+        "items": 15
+      }
+    ],
+    "fetched_at": "2026-10-25T12:49:57-04:00",
+    "note": "Titulares locales (San Pedro de Macoris / region Este) primero; luego titulares nacionales, etiquetados por alcance."
+  },
+  "fetch_log": [
+    {
+      "source": "COE",
+      "ok": true,
+      "detail": "bulletin 'El COE coloca 04 provincia en alerta amarilla y mantiene 08 ' date=2026-10-25T00:00:00-04:00 verde=9 amarilla=4 roja=0 spm=None"
+    },
+    {
+      "source": "DefensaCivil",
+      "ok": true,
+      "detail": "4 notices, latest 'Director Carlos Paulino participa en encuentro iberoamerican'"
+    },
+    {
+      "source": "OpenMeteo",
+      "ok": true,
+      "detail": "obs 2026-10-25T12:45 temp=28.6C code=3 age=4min hero=ok"
+    },
+    {
+      "source": "INDOMET",
+      "ok": true,
+      "detail": "5 items, latest 'Boletín de Riesgo por Calor: Vigente hasta el 6 de octubre' 2026-09-30T18:05:35-04:00"
+    },
+    {
+      "source": "BCRD-TMC4001",
+      "ok": false,
+      "detail": "USD compra mismatch vs homepage widget; homepage kept"
+    },
+    {
+      "source": "BCRD",
+      "ok": true,
+      "detail": "date=2026-10-23 USD 60.3454/60.7345 EUR compra=68.1627 cross_usd=61.415139"
+    },
+    {
+      "source": "News:Conexion 23 - San Pedro de Macoris",
+      "ok": true,
+      "detail": "10 items"
+    },
+    {
+      "source": "News:Conexion 23 - Provincias del Este",
+      "ok": true,
+      "detail": "10 items"
+    },
+    {
+      "source": "News:Diario Libre",
+      "ok": true,
+      "detail": "35 items"
+    },
+    {
+      "source": "News:El Nuevo Diario",
+      "ok": true,
+      "detail": "10 items"
+    },
+    {
+      "source": "News:El Dia",
+      "ok": true,
+      "detail": "15 items"
+    }
+  ]
+}
